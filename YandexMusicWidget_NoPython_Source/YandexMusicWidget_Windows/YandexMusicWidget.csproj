@@ -1,3 +1,4 @@
+
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -9,7 +10,4 @@
     <AssemblyName>YandexMusicWidget</AssemblyName>
     <RootNamespace>YandexMusicWidget</RootNamespace>
   </PropertyGroup>
-  <ItemGroup>
-    <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.22621.2428" />
-  </ItemGroup>
 </Project>
